@@ -6,4 +6,4 @@ System components
 
 * [[Importer]]
 
- * [[Input details]]
+  * [[Input details]]
