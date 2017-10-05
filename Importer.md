@@ -1,1 +1,3 @@
 [[images/importer.png]]
+
+The Importer supports several different file formats that must be transformed into the Solr XML formatted files and then sent to Solr. The main idea is that each incoming file format has its own parser which produces simple Java data structures containing key-value-pairs. Those output data structures from different parsers all have the same format, so they can be converted to Solr XML files in one step.
