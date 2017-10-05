@@ -1,1 +1,3 @@
 [[images/importer-inputs.png]]
+
+The catalog contains many entries that we don't need in this project. The relevant ones are listed in the Excel file. They are referred to by PPNs (id numbers). For this reason, the Importer first reads the Excel file extracting data for Solr while at the same time transmitting the PPNs to the catalog parser. Now, the catalog parser can query the catalog for the correct entries and also produce data entries for Solr.
